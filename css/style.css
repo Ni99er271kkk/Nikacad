@@ -1,0 +1,89 @@
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: aliceblue;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 15px 40px; 
+            display: flex;              
+            justify-content: space-between; 
+            align-items: center;        
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff6600;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .no-style-list {
+            list-style-type: none; 
+            margin: 0;             
+            padding: 0;            
+            display: flex;
+        }
+
+        .ordered-list {
+            display: flex;
+            font-size: 30px;
+            font-weight: 100;
+            background-image: url(https://i1.sndcdn.com/avatars-zaCUjzWzmpQ5cqzn-4EqdxQ-t1080x1080.jpg);
+            width: 500px;
+            height: 300px;
+        }
+
+        .images {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .images img {
+            width: 300px;
+            height: inherit;
+        }
+
+        .images ul {
+            list-style: none;
+        }
+
+        table, th, td {
+            border:1px solid black;
+        }
+
+        .iframes {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        

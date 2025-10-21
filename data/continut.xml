@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<platforma nume="Nikacad" limba="ro" autor="Untila Stefan" an="2025">
+    <meta>
+        <keywords>Nikacad, IT, cursuri, programare</keywords>
+    </meta>
+
+    <header>
+        <titlu>Nikacad</titlu>
+        <navigare>
+            <link pagina="acasa">Acasă</link>
+            <link pagina="cursuri">Cursuri</link>
+            <link pagina="despre">Despre noi</link>
+            <link pagina="contact">Contact</link>
+        </navigare>
+    </header>
+
+    <continut>
+        <sectiune titlu="Bine ai venit pe platforma Nikacad!">
+            <paragraf>
+                Aici vei găsi resurse utile pentru a învăța programare, dezvoltare web și alte domenii IT. 
+                Cursurile sunt structurate pentru începători și avansați, cu exemple practice și explicații clare.
+            </paragraf>
+            <imagine src="assets/img/360_F_1580630303_51KyzBRDi7IZ3iNlKZWAt9Ns31UODCel.webp" descriere="Ilustrație IT" />
+            <ascii_art>
+                #    #     #     ####    ####   ######  #####  
+                ##   #     #    #    #  #    #  #       #    #  
+                # #  #     #    #       #       #####   #    #  
+                #  # #     #    #  ###  #  ###  #       #####  
+                #   ##     #    #    #  #    #  #       #   #  
+                #    #     #     ####    ####   ######  #    #
+            </ascii_art>
+        </sectiune>
+    </continut>
+
+    <footer>
+        copy 2025 Nikacad. Toate drepturile rezervate.
+    </footer>
+</platforma>
